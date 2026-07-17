@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#8A5468">
+<meta name="description" content="NAILS 1990 — Nagelstudio im Severinsviertel, Köln-Südstadt. Gel- & Acryl-Modellage, Nageldesign, French, Maniküre, Pediküre und Wimpernverlängerung. Jetzt Termin anfragen.">
+<title>NAILS 1990 — Nagelstudio in der Kölner Südstadt</title>
+<link rel="icon" href="nailart.png">
+<link rel="apple-touch-icon" href="nailart.png">
+<!-- share preview (Open Graph / Twitter) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NAILS 1990 Köln">
+<meta property="og:title" content="NAILS 1990 — Nagelstudio in der Kölner Südstadt">
+<meta property="og:description" content="Nagelstudio im Severinsviertel: Gel- & Acryl-Modellage, Nageldesign, French, Maniküre, Pediküre und Wimpernverlängerung. Jetzt Termin anfragen.">
+<meta property="og:image" content="https://runassembly.github.io/sam-nails1990/og.jpg">
+<meta property="og:url" content="https://runassembly.github.io/sam-nails1990/">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NAILS 1990 — Nagelstudio in der Kölner Südstadt">
+<meta name="twitter:description" content="Gel- & Acryl-Modellage, Nageldesign, French, Maniküre, Pediküre & Wimpern im Severinsviertel.">
+<meta name="twitter:image" content="https://runassembly.github.io/sam-nails1990/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ground:#F8F1EE; --ink:#2C2329; --soft:#7A6A70; --accent:#8A5468; --deep:#6B3B4E; --gold:#B08D57;
+    --line:#E7D9D3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--ground);color:var(--ink);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  a{text-decoration:none;color:inherit}
+  .display{font-family:'Cormorant Garamond',serif}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:15px 30px;font-size:14px;font-weight:600;transition:transform .2s ease,opacity .2s ease;cursor:pointer;border:none;font-family:inherit}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-solid{background:var(--accent);color:#fff}
+  .btn-ghost{border:1px solid rgba(44,35,41,.28);color:var(--ink);background:transparent}
+  .btn-onhero{background:#fff;color:var(--deep)}
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  .kicker{font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+
+  /* ---------- header ---------- */
+  header{position:absolute;top:0;left:0;right:0;z-index:20}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  .brand{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:25px;color:#fff;letter-spacing:1.5px;text-shadow:0 2px 18px rgba(0,0,0,.35);display:flex;align-items:center;gap:12px}
+  .brand-logo{height:38px;width:auto;filter:drop-shadow(0 2px 10px rgba(0,0,0,.4))}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 50%}
+  .hero-bg::after{content:'';position:absolute;inset:0;background:
+     linear-gradient(100deg, rgba(46,26,37,.80) 0%, rgba(46,26,37,.52) 32%, rgba(46,26,37,.14) 58%, transparent 78%),
+     linear-gradient(180deg, rgba(46,26,37,.42) 0%, transparent 26%, transparent 52%, rgba(46,26,37,.82) 100%)}
+  .hero-inner{position:relative;z-index:10;padding:0 0 40px}
+  .hero .kicker{color:#f0d7de}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:700;color:#fff;font-size:clamp(52px,9vw,102px);line-height:.98;letter-spacing:.5px;margin-top:16px;text-shadow:0 3px 30px rgba(0,0,0,.4)}
+  .hero h1 em{font-style:italic;color:#EBC98A}
+  .hero .lede{margin-top:22px;max-width:530px;color:rgba(255,255,255,.92);font-size:clamp(15px,2vw,18px);line-height:1.6;text-shadow:0 1px 14px rgba(0,0,0,.4)}
+  .hero .cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+  .hero .meta{margin-top:30px;font-size:13px;color:rgba(255,255,255,.85);font-weight:500;letter-spacing:.02em;text-shadow:0 1px 12px rgba(0,0,0,.6)}
+  @media(max-width:820px){
+    .hero-bg::after{background:linear-gradient(180deg, rgba(46,26,37,.52) 0%, rgba(46,26,37,.32) 26%, rgba(46,26,37,.5) 54%, rgba(46,26,37,.88) 100%)}
+  }
+
+  /* ---------- intro ---------- */
+  .intro{padding:96px 0}
+  .intro .grid{display:grid;grid-template-columns:1fr;gap:28px}
+  .intro h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(30px,4.4vw,46px);line-height:1.08;letter-spacing:-.01em;max-width:16ch}
+  .intro h2 span{color:var(--accent)}
+  .intro p{color:var(--soft);font-size:16px;line-height:1.7;max-width:56ch}
+  .rule{width:60px;height:2px;background:var(--gold);border-radius:2px;margin:6px 0 2px}
+  @media(min-width:820px){ .intro .grid{grid-template-columns:1.05fr 1fr;align-items:center;gap:60px} }
+
+  /* ---------- feature cards ---------- */
+  .dishes{padding:12px 0 40px}
+  .dishes .head{max-width:640px}
+  .dishes h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(30px,4.6vw,50px);letter-spacing:-.01em;margin-top:10px}
+  .cards{margin-top:46px;display:grid;grid-template-columns:1fr;gap:20px}
+  @media(min-width:720px){ .cards{grid-template-columns:repeat(3,1fr)} }
+  .card{position:relative;height:420px;border-radius:22px;overflow:hidden;box-shadow:0 20px 50px -28px rgba(0,0,0,.5);cursor:pointer}
+  .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+  .card:hover img{transform:scale(1.06)}
+  .card::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,20,30,.05) 0%,transparent 32%,rgba(40,20,30,.35) 60%,rgba(40,20,30,.86) 100%)}
+  .card .txt{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:24px}
+  .card .txt h3{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:27px;color:#fff}
+  .card .txt p{margin-top:6px;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.85)}
+
+  /* ---------- services / menu ---------- */
+  .menu{padding:70px 0 20px}
+  .menu .mhead{max-width:680px;margin-bottom:20px}
+  .menu h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(30px,4.6vw,50px);letter-spacing:-.01em;margin-top:10px}
+  .menu .mlede{margin-top:12px;color:var(--soft);font-size:15px;line-height:1.6;max-width:60ch}
+  .mcols{margin-top:40px;columns:2;column-gap:64px}
+  @media(max-width:820px){ .mcols{columns:1} }
+  .mgroup{margin-bottom:32px;break-inside:avoid}
+  .mgroup h3{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:23px;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);display:flex;align-items:center;gap:14px}
+  .mgroup h3::after{content:'';flex:1;height:1px;background:var(--line)}
+  .msub{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--gold);margin:16px 0 2px}
+  .mrow{display:flex;align-items:baseline;gap:10px;margin-top:13px}
+  .mrow .n{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:19px;white-space:normal}
+  .mrow .d{flex:1;border-bottom:1.5px dotted #d9c4bd;transform:translateY(-4px);min-width:14px}
+  .mrow .p{font-weight:600;font-size:15px;color:var(--accent);white-space:nowrap}
+  .mdesc{font-size:13px;line-height:1.5;color:var(--soft);margin-top:4px;max-width:96%}
+  .mnote{font-size:12.5px;color:var(--soft);margin-top:10px;line-height:1.6}
+  .mlegend{margin-top:18px;font-size:12px;color:var(--soft);letter-spacing:.02em}
+
+  /* ---------- gallery ---------- */
+  .gallery{padding:80px 0 20px}
+  .gallery .ghead{max-width:640px;margin-bottom:38px}
+  .gallery h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(30px,4.6vw,50px);letter-spacing:-.01em;margin-top:10px}
+  .ggrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media(min-width:820px){ .ggrid{grid-template-columns:repeat(4,1fr)} }
+  .ggrid .g{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 16px 42px -30px rgba(0,0,0,.5)}
+  .ggrid .g img{width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+  .ggrid .g:hover img{transform:scale(1.07)}
+  .ggrid .g.tall{grid-row:span 1}
+
+  /* ---------- statement ---------- */
+  .statement{padding:110px 0}
+  .statement p{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:clamp(26px,4.6vw,46px);line-height:1.24;letter-spacing:-.01em;text-align:center;max-width:20ch;margin:0 auto}
+  .statement p span{color:var(--accent)}
+
+  /* ---------- reviews ---------- */
+  .reviews{padding:20px 0 20px}
+  .reviews .rhead{display:flex;flex-direction:column;gap:14px;align-items:flex-start;margin-bottom:44px}
+  .reviews h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(30px,4.6vw,50px);letter-spacing:-.01em}
+  .rating{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .rating .score{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:40px;color:var(--accent);line-height:1}
+  .rating .stars{color:var(--gold);font-size:19px;letter-spacing:2px}
+  .rating .src{font-size:13px;color:var(--soft)}
+  .rgrid{display:grid;grid-template-columns:1fr;gap:20px}
+  .rcard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 26px 24px;box-shadow:0 14px 40px -30px rgba(0,0,0,.4);max-width:620px}
+  .rcard .qstars{color:var(--gold);font-size:15px;letter-spacing:2px}
+  .rcard p{margin-top:12px;font-size:16.5px;line-height:1.6;color:var(--ink);font-family:'Cormorant Garamond',serif;font-style:italic}
+  .rcard .who{margin-top:16px;display:flex;align-items:center;gap:11px}
+  .rcard .av{width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:17px}
+  .rcard .nm{font-weight:600;font-size:14.5px}
+  .rcard .via{font-size:12px;color:var(--soft)}
+
+  /* ---------- ambiance band ---------- */
+  .ambiance{padding:80px 0 20px}
+  .ambiance .band{position:relative;border-radius:28px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end}
+  .ambiance .band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .ambiance .band::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,20,30,.15) 0%,transparent 30%,rgba(40,20,30,.35) 62%,rgba(40,20,30,.88) 100%)}
+  .ambiance .cap{position:relative;z-index:2;padding:38px 34px;color:#fff;max-width:560px}
+  .ambiance .cap .kicker{color:#f0d7de}
+  .ambiance .cap h3{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(26px,3.6vw,38px);margin-top:8px;line-height:1.06}
+  .ambiance .cap p{margin-top:10px;font-size:15px;line-height:1.6;color:rgba(255,255,255,.9);max-width:44ch}
+
+  /* ---------- reserve / booking ---------- */
+  .reserve{padding:70px 0 96px}
+  .reserve .box{background:var(--accent);color:#fff;border-radius:28px;padding:64px 40px;text-align:center}
+  .reserve h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(32px,5vw,58px);line-height:1.02}
+  .reserve .sub{margin:16px auto 0;max-width:470px;color:rgba(255,255,255,.88);font-size:15.5px;line-height:1.6}
+  .reserve .phone{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .reserve .phone .btn{font-size:15px;padding:16px 34px}
+  .info{margin-top:40px;display:grid;grid-template-columns:1fr;gap:22px;text-align:left;max-width:760px;margin-left:auto;margin-right:auto}
+  @media(min-width:720px){ .info{grid-template-columns:repeat(3,1fr)} }
+  .info .col .l{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:rgba(255,255,255,.7)}
+  .info .col .v{margin-top:8px;font-size:14.5px;line-height:1.65;color:#fff}
+  .info .col .v a{border-bottom:1px solid rgba(255,255,255,.4)}
+
+  /* ---------- footer ---------- */
+  footer{padding:34px 0 44px;border-top:1px solid var(--line)}
+  .foot{display:flex;flex-direction:column;gap:10px;align-items:flex-start;justify-content:space-between}
+  .foot .b{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:20px;color:var(--accent);letter-spacing:1px}
+  .foot .r{font-size:12.5px;color:var(--soft)}
+  .foot a.ig{color:var(--accent);border-bottom:1px solid rgba(138,84,104,.4)}
+  @media(min-width:720px){ .foot{flex-direction:row;align-items:center} }
+
+  /* ---------- modal ---------- */
+  .modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+  .modal.open{display:flex}
+  .modal .scrim{position:absolute;inset:0;background:rgba(46,26,37,.6);backdrop-filter:blur(3px)}
+  .modal .sheet{position:relative;z-index:2;background:var(--ground);border-radius:24px;max-width:460px;width:100%;padding:38px 32px 30px;box-shadow:0 40px 90px -30px rgba(0,0,0,.6);max-height:92vh;overflow:auto}
+  .modal .x{position:absolute;top:16px;right:18px;font-size:26px;line-height:1;color:var(--soft);background:none;border:none;cursor:pointer}
+  .modal h3{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:30px;color:var(--accent)}
+  .modal .msub2{margin-top:8px;color:var(--soft);font-size:14px;line-height:1.55}
+  .field{margin-top:16px;text-align:left}
+  .field label{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--soft);margin-bottom:6px}
+  .field input,.field textarea,.field select{width:100%;border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 14px;font-family:inherit;font-size:15px;color:var(--ink)}
+  .field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--accent)}
+  .frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .modal .submit{margin-top:22px;width:100%}
+  .modal .fineprint{margin-top:14px;font-size:12px;color:var(--soft);line-height:1.5;text-align:center}
+  .modal .fineprint a{color:var(--accent);border-bottom:1px solid rgba(138,84,104,.35)}
+  .thanks{display:none;text-align:center;padding:14px 0}
+  .thanks.show{display:block}
+  .thanks .ok{font-size:44px}
+  .thanks h3{margin-top:6px}
+  .thanks p{margin-top:10px;color:var(--soft);font-size:14.5px;line-height:1.6}
+</style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"><img src="hero.png" alt="Modernes Nagelstudio NAILS 1990 in der Kölner Südstadt"></div>
+    <header>
+      <div class="wrap nav">
+        <div class="brand">NAILS 1990</div>
+        <button class="btn btn-onhero" data-reserve>Termin anfragen</button>
+      </div>
+    </header>
+    <div class="wrap hero-inner">
+      <p class="kicker reveal">Nagelstudio im Severinsviertel · Köln-Südstadt</p>
+      <h1 class="reveal">Schöne Nägel,<br>mitten in der <em>Südstadt.</em></h1>
+      <p class="lede reveal">Gel- und Acryl-Modellage, kreatives Nageldesign, French, Maniküre, Pediküre und Wimpernverlängerung — mit viel Liebe zum Detail und einer herzlichen Atmosphäre auf der Severinstraße. Komm vorbei oder frag ganz einfach online deinen Termin an.</p>
+      <div class="cta reveal">
+        <button class="btn btn-solid" data-reserve>Termin anfragen</button>
+        <a href="#services" class="btn btn-onhero">Leistungen &amp; Preise</a>
+      </div>
+      <p class="meta reveal">Severinstraße 66 · 50678 Köln · 0221 42321271</p>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <div class="wrap grid">
+      <div class="reveal">
+        <p class="kicker">Willkommen</p>
+        <h2>Dein Nagelstudio im <span>Severinsviertel</span>.</h2>
+      </div>
+      <div class="reveal">
+        <div class="rule"></div>
+        <p>Seit 2018 sind wir auf der Severinstraße zu Hause — ein kleines, herzliches Studio mitten in der Kölner Südstadt. Bei uns bekommst du kreatives, schickes und absolut stylisches Nageldesign, von klassischem French bis zu trendigen Farben, Chrome und Cat-Eye. Wir arbeiten mit modernem Equipment und viel Erfahrung, besonders bei der Gel-Modellage, damit deine Nägel lange perfekt halten — ohne Kratzer und Risse. Kein Massenbetrieb, keine Hektik: Bei uns wirst du in Ruhe beraten und wie ein Familienmitglied umsorgt.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE CARDS -->
+  <section class="dishes" id="highlights">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="kicker">Das machen wir</p>
+        <h2>Für Nägel, die du zeigen willst.</h2>
+      </div>
+      <div class="cards">
+        <div class="card reveal" data-reserve>
+          <img src="gel.png" alt="Elegante Gel-Modellage mit gepflegten Nägeln">
+          <div class="txt">
+            <h3>Gel &amp; Acryl</h3>
+            <p>Langlebige Modellage in Naturlook, Babyboomer, Farbe oder French — sauber gearbeitet und perfekt in Form.</p>
+          </div>
+        </div>
+        <div class="card reveal" data-reserve>
+          <img src="nailart.png" alt="Kreatives Nageldesign und Nail-Art">
+          <div class="txt">
+            <h3>Nageldesign</h3>
+            <p>Chrome, Marmor, Cat-Eye, Ombré und feine Nail-Art — dein Wunschdesign, individuell umgesetzt.</p>
+          </div>
+        </div>
+        <div class="card reveal" data-reserve>
+          <img src="lash.png" alt="Wimpernverlängerung im Studio">
+          <div class="txt">
+            <h3>Wimpern</h3>
+            <p>Wimpernverlängerung für einen wachen, natürlich-schönen Blick — passend zu deinem Typ.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="menu" id="services">
+    <div class="wrap">
+      <div class="mhead reveal">
+        <p class="kicker">Leistungen &amp; Preise</p>
+        <h2>Unsere Leistungen.</h2>
+        <p class="mlede">Eine Auswahl unserer Behandlungen mit Preisen. Du bist dir nicht sicher, was zu dir passt? Frag einfach deinen Termin an — wir beraten dich in Ruhe. Alle Preise in Euro.</p>
+      </div>
+      <div class="mcols">
+
+        <div class="mgroup reveal">
+          <h3>Nägel — Neu-Set</h3>
+          <div class="msub">Nagelmodellage · Pulver- oder UV-Gel-System</div>
+          <div class="mrow"><span class="n">Natur / Naturlook</span><span class="d"></span><span class="p">€27</span></div>
+          <div class="mdesc">Natürliche Modellage, ca. 40 Min.</div>
+          <div class="mrow"><span class="n">Babyboomer</span><span class="d"></span><span class="p">€32</span></div>
+          <div class="mrow"><span class="n">Farbe</span><span class="d"></span><span class="p">€32</span></div>
+          <div class="mrow"><span class="n">French (Extreme Style)</span><span class="d"></span><span class="p">€37</span></div>
+          <div class="mrow"><span class="n">Magnet / Cat-Eye</span><span class="d"></span><span class="p">€37</span></div>
+          <div class="mrow"><span class="n">Ombré / Farbverlauf</span><span class="d"></span><span class="p">€37</span></div>
+          <div class="mrow"><span class="n">Glitzerverlauf</span><span class="d"></span><span class="p">€37</span></div>
+          <div class="mrow"><span class="n">Chrom / Marmor</span><span class="d"></span><span class="p">€42</span></div>
+          <div class="mnote">Extra Lang: Aufschlag €5.</div>
+        </div>
+
+        <div class="mgroup reveal">
+          <h3>Nägel — Auffüllen</h3>
+          <div class="msub">Refill · Pulver- oder UV-Gel-System</div>
+          <div class="mrow"><span class="n">Naturlook</span><span class="d"></span><span class="p">€27</span></div>
+          <div class="mrow"><span class="n">Babyboomer</span><span class="d"></span><span class="p">€32</span></div>
+          <div class="mrow"><span class="n">Farbe</span><span class="d"></span><span class="p">€32</span></div>
+          <div class="mrow"><span class="n">French (Extreme Style)</span><span class="d"></span><span class="p">€37</span></div>
+          <div class="mrow"><span class="n">Magnet / Cat-Eye</span><span class="d"></span><span class="p">€37</span></div>
+          <div class="mrow"><span class="n">Ombré / Farbverlauf</span><span class="d"></span><span class="p">€37</span></div>
+          <div class="mrow"><span class="n">Glitzerverlauf</span><span class="d"></span><span class="p">€37</span></div>
+          <div class="mrow"><span class="n">Chrom / Marmor</span><span class="d"></span><span class="p">€42</span></div>
+          <div class="mnote">Extra Lang: Aufschlag €5.</div>
+        </div>
+
+        <div class="mgroup reveal">
+          <h3>Maniküre</h3>
+          <div class="mrow"><span class="n">Maniküre</span><span class="d"></span><span class="p">€17</span></div>
+          <div class="mdesc">Klassische Handpflege, ca. 20 Min.</div>
+          <div class="mrow"><span class="n">Maniküre mit Nagellack</span><span class="d"></span><span class="p">€22</span></div>
+          <div class="mrow"><span class="n">Shellac-Maniküre</span><span class="d"></span><span class="p">€27</span></div>
+          <div class="mrow"><span class="n">Handpflege — Feilen</span><span class="d"></span><span class="p">€7</span></div>
+        </div>
+
+        <div class="mgroup reveal">
+          <h3>Pediküre</h3>
+          <div class="mrow"><span class="n">Pediküre (ohne Lack)</span><span class="d"></span><span class="p">€27</span></div>
+          <div class="mrow"><span class="n">Pediküre mit Nagellack</span><span class="d"></span><span class="p">€32</span></div>
+          <div class="mrow"><span class="n">Shellac-Pediküre</span><span class="d"></span><span class="p">€42</span></div>
+          <div class="mrow"><span class="n">Pediküre mit Gel</span><span class="d"></span><span class="p">€47</span></div>
+        </div>
+
+        <div class="mgroup reveal">
+          <h3>Kombi</h3>
+          <div class="mrow"><span class="n">Maniküre &amp; Pediküre (ohne Lack)</span><span class="d"></span><span class="p">€44</span></div>
+          <div class="mrow"><span class="n">Shellac Maniküre &amp; Pediküre</span><span class="d"></span><span class="p">€69</span></div>
+        </div>
+
+        <div class="mgroup reveal">
+          <h3>Wimpern</h3>
+          <div class="mrow"><span class="n">Wimpernverlängerung</span><span class="d"></span><span class="p">ab €27</span></div>
+          <div class="mdesc">Für einen natürlich-schönen, wachen Blick — wir beraten dich gern zur passenden Technik.</div>
+        </div>
+
+      </div>
+      <p class="mnote">Du hast einen Design-Wunsch, den du hier nicht findest? Sprich uns an — wir setzen ihn gern um.</p>
+      <p class="mlegend">Preisauswahl auf Basis der aktuellen Behandlungsliste. Alle Preise in Euro, inkl. MwSt.</p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="galerie">
+    <div class="wrap">
+      <div class="ghead reveal">
+        <p class="kicker">Galerie</p>
+        <h2>Ein kleiner Blick auf unsere Arbeit.</h2>
+      </div>
+      <div class="ggrid">
+        <div class="g reveal"><img src="nailart.png" alt="Nageldesign mit French und Chrome"></div>
+        <div class="g reveal"><img src="gel.png" alt="Gepflegte Gel-Nägel in Nude"></div>
+        <div class="g reveal"><img src="corner.png" alt="Gemütliche Ecke im Studio"></div>
+        <div class="g reveal"><img src="lash.png" alt="Wimpernverlängerung Detail"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATEMENT -->
+  <section class="statement">
+    <div class="wrap">
+      <p class="reveal">„Kreativ, schick und absolut stylisch — schöne Nägel, gemacht mit <span>Herz</span>.”</p>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="rhead reveal">
+        <p class="kicker">Was Gäste sagen</p>
+        <h2>Von Gästen geliebt.</h2>
+        <div class="rating">
+          <span class="score">4,6</span>
+          <span class="stars">★★★★★</span>
+          <span class="src">Bewertung auf Treatwell · über 2.400 Bewertungen</span>
+        </div>
+      </div>
+      <div class="rgrid">
+        <div class="rcard reveal">
+          <div class="qstars">★★★★★</div>
+          <p>„Sie werden von Herzen wie ein Familienmitglied bedient.”</p>
+          <div class="who"><div class="av">★</div><div><div class="nm">Verifizierte Bewertung</div><div class="via">koeln.de · Nov. 2025</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMBIANCE -->
+  <section class="ambiance">
+    <div class="wrap">
+      <div class="band reveal">
+        <img src="corner.png" alt="Innenraum von NAILS 1990, Köln-Südstadt">
+        <div class="cap">
+          <p class="kicker">Unser Studio</p>
+          <h3>Ruhig, modern, herzlich.</h3>
+          <p>Modernes Equipment, eine entspannte Atmosphäre und Zeit für dich — mitten auf der Severinstraße, kein Massenbetrieb. Komm vorbei und lass dich verwöhnen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE / BOOKING -->
+  <section class="reserve" id="termin">
+    <div class="wrap">
+      <div class="box reveal">
+        <h2>Termin anfragen.</h2>
+        <p class="sub">Sag uns kurz, welche Behandlung du möchtest und wann es dir passt — wir melden uns und bestätigen deinen Termin. Oder ruf einfach an, wir freuen uns auf dich.</p>
+        <div class="phone">
+          <button class="btn btn-onhero" data-reserve>Termin anfragen</button>
+          <a href="tel:+4922142321271" class="btn btn-ghost" style="border-color:rgba(255,255,255,.5);color:#fff">Anrufen · 0221 42321271</a>
+        </div>
+        <div class="info">
+          <div class="col">
+            <div class="l">Adresse</div>
+            <div class="v">Severinstraße 66<br>50678 Köln-Südstadt</div>
+          </div>
+          <div class="col">
+            <div class="l">Öffnungszeiten</div>
+            <div class="v">Mo–Fr 09:30–19:30<br>Sa 09:30–18:40<br>So geschlossen</div>
+          </div>
+          <div class="col">
+            <div class="l">Kontakt</div>
+            <div class="v"><a href="tel:+4922142321271">0221 42321271</a><br><a href="tel:+491742460896">0174 2460896</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap foot">
+      <span class="b">NAILS 1990</span>
+      <span class="r">Nagelstudio · Severinstraße 66 · 50678 Köln-Südstadt · 0221 42321271 · <a class="ig" href="https://www.instagram.com/nails.1990.cologne/" target="_blank" rel="noopener">@nails.1990.cologne</a></span>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal" id="resModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="scrim" data-close></div>
+    <div class="sheet">
+      <button class="x" data-close aria-label="Schließen">×</button>
+      <div id="resForm">
+        <h3>Termin anfragen</h3>
+        <p class="msub2">Trag kurz deine Wunsch-Behandlung und -Zeit ein — wir bestätigen deinen Termin so schnell wie möglich.</p>
+        <div class="field">
+          <label for="rName">Name</label>
+          <input id="rName" type="text" placeholder="Dein Name" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="rService">Behandlung</label>
+          <select id="rService">
+            <option>Neu-Set / Modellage</option>
+            <option>Auffüllen (Refill)</option>
+            <option>Nageldesign / Nail-Art</option>
+            <option>French</option>
+            <option>Maniküre</option>
+            <option>Pediküre</option>
+            <option>Maniküre &amp; Pediküre</option>
+            <option>Wimpernverlängerung</option>
+            <option>Beratung / noch unsicher</option>
+          </select>
+        </div>
+        <div class="frow">
+          <div class="field">
+            <label for="rDate">Datum</label>
+            <input id="rDate" type="date">
+          </div>
+          <div class="field">
+            <label for="rTime">Uhrzeit</label>
+            <input id="rTime" type="time">
+          </div>
+        </div>
+        <div class="field">
+          <label for="rPhone">Telefon</label>
+          <input id="rPhone" type="tel" placeholder="Für die Bestätigung" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="rNote">Nachricht (optional)</label>
+          <textarea id="rNote" rows="2" placeholder="Wunschdesign, Farbe, Fragen …"></textarea>
+        </div>
+        <button class="btn btn-solid submit" id="rSubmit">Anfrage senden</button>
+        <p class="fineprint">Lieber direkt? Ruf uns an: <a href="tel:+4922142321271">0221 42321271</a></p>
+      </div>
+      <div class="thanks" id="resThanks">
+        <div class="ok">✓</div>
+        <h3>Danke, wir haben deine Anfrage.</h3>
+        <p>Wir melden uns, um deinen Termin zu bestätigen. Für eine sofortige Terminvergabe ruf uns gerne an unter <a href="tel:+4922142321271" style="color:var(--accent)">0221 42321271</a>.</p>
+        <button class="btn btn-ghost" data-close style="margin-top:18px">Schließen</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // reveal on scroll
+    const io = new IntersectionObserver((es)=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach((el,i)=>{ el.style.transitionDelay=(Math.min(i,4)*70)+'ms'; io.observe(el); });
+
+    // booking modal (self-contained — no outbound links)
+    const modal=document.getElementById('resModal');
+    const openModal=()=>{ modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; };
+    const closeModal=()=>{ modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; };
+    document.querySelectorAll('[data-reserve]').forEach(b=>b.addEventListener('click',openModal));
+    document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',closeModal));
+    document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeModal(); });
+    document.getElementById('rSubmit').addEventListener('click',()=>{
+      // front-end only for now — captures the enquiry; wired to booking/lead-agent on sign-up
+      document.getElementById('resForm').style.display='none';
+      document.getElementById('resThanks').classList.add('show');
+    });
+  </script>
+</body>
+</html>
